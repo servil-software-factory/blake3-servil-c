@@ -1,3 +1,10 @@
+> **Experimental / Deprecated — Not Supported.**
+> This C API (`b3.h`) was split out of [`servil-software-factory/BLAKE3`](https://github.com/servil-software-factory/BLAKE3)
+> after `0.12.0` so the supported Rust library repository carries no unused `extern "C"` FFI surface.
+> Per [Servil Software Factory's project tiers](https://github.com/servil-software-factory),
+> this repository is **not supported**: we do not commit to bug fixes, security updates, API stability,
+> or continued maintenance. Do not rely on it in production.
+
 # BLAKE3 servil for C and C++
 
 `libb3_servil` exposes BLAKE3-Servil's convenience API through
